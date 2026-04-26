@@ -1,0 +1,11 @@
+=== DPI FINAL REPORT ===
+Generated: 2026-02-23T23:22:10.883637700
+
+Total Packets: 571
+TCP Packets: 332
+UDP Packets: 226
+Alerts: 227
+
+Protocol Distribution:
+ - UNKNOWN / OTHER: 524
+ - DNS Traffic: 34
